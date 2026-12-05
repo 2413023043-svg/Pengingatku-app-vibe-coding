@@ -19,7 +19,7 @@ class AlarmTaskApp extends ConsumerStatefulWidget {
 class _AlarmTaskAppState extends ConsumerState<AlarmTaskApp>
     with WidgetsBindingObserver {
   final GlobalKey<NavigatorState> _navigatorKey = GlobalKey<NavigatorState>();
-  StreamSubscription<AlarmSet>? _ringSub;
+  StreamSubscription<dynamic>? _ringSub;
   int? _activeRingingAlarmId;
 
   @override
