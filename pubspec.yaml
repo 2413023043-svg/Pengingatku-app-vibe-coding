@@ -33,7 +33,7 @@ dependencies:
 
   # Device Permissions, Picker & Utilities
   permission_handler: ^11.3.1
-  file_picker: ^8.1.7
+  file_picker: ^10.3.3
   uuid: ^4.5.1
   intl: ^0.20.2
   connectivity_plus: ^6.1.2
